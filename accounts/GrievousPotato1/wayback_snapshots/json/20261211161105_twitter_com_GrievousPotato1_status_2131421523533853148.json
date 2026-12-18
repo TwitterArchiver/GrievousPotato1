@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2055822314969665536",
+    "conversation_id": "2131363929607770338",
+    "created_at": "2026-12-11T16:11:05.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T17:11:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131421523533853148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3013093352",
+          "start": 0,
+          "username": "yuda5_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131421523533853148",
+    "in_reply_to_user_id": "3013093352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131363929607770338",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuda5_8964 课大了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055822314969665536",
+        "conversation_id": "2131363929607770338",
+        "created_at": "2026-12-11T16:11:05.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T17:11:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131421523533853148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3013093352",
+              "start": 0,
+              "username": "yuda5_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131421523533853148",
+        "in_reply_to_user_id": "3013093352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131363929607770338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuda5_8964 课大了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2131363929607770338",
+        "created_at": "2026-12-11T12:22:14.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T13:22:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131363929607770338"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuda5_8964/sta…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/yuda5_8964/status/2131331897590731256",
+              "start": 26,
+              "url": "https://t.co/gM9aymGOOc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131363929607770338",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 892,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131331897590731256",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我奶直接倒床上了，然后她说更精神了，还有点灵魂出窍 https://t.co/gM9aymGOOc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-17T01:27:33.000Z",
+        "description": "同类互fo，成分请查看@aeglepotato/点赞狂魔/平时喜欢说怪话和发癫/一般通过肉块爱好者/备用@aeglepotato /🦋@aeglepotato /匿名提问箱https://t.co/C8vIKrLtCN（最近不回复）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 79,
+                "start": 67,
+                "username": "aeglepotato"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/aeglepotato",
+                "end": 109,
+                "expanded_url": "https://ngl.link/aeglepotato",
+                "start": 86,
+                "url": "https://t.co/C8vIKrLtCN"
+              }
+            ]
+          }
+        },
+        "id": "2055822314969665536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131421523533853148",
+        "name": "🌈ALLice⛄赛博幽灵（半退推）",
+        "pinned_tweet_id": "2064878659698102753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055822314969665536/1790741335",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067517312576421888/aGH7Myxd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 519,
+          "like_count": 23872,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 2135
+        },
+        "url": "",
+        "username": "GrievousPotato1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "主人@0508dxm 防炸@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 2,
+                "username": "0508dxm"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7KU3H"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "除了空白账号都会回",
+        "most_recent_tweet_id": "2131415019640525017",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 493,
+          "like_count": 30244,
+          "listed_count": 1,
+          "media_count": 189,
+          "tweet_count": 3098
+        },
+        "url": "https://t.co/yymNQ7KU3H",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

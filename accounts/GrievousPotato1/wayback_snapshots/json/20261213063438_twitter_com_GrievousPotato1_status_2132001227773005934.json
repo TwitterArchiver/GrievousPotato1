@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131943652083806208"
+      ],
+      "media_source_tweet_id": [
+        "2131943669825679566"
+      ]
+    },
+    "author_id": "2055822314969665536",
+    "conversation_id": "2132001227773005934",
+    "created_at": "2026-12-13T06:34:38.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T07:34:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132001227773005934"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2113537801484664832",
+          "start": 3,
+          "username": "C10CC3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ewBBCbYo1o",
+          "end": 98,
+          "expanded_url": "https://x.com/C10CC3/status/2131943669825679566/photo/1",
+          "media_key": "3_2131943652083806208",
+          "start": 75,
+          "url": "https://t.co/ewBBCbYo1o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132001227773005934",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131943652083806208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131943669825679566",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @C10CC3: 提醒各位：去精神科医院看病时，千万别花钱做所谓的“神经递质检测”和“脑涨落图”这类检查，它们本质上是用伪科学包装的骗钱项目… https://t.co/ewBBCbYo1o"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2419,
+        "media_key": "3_2131943652083806208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYvdL-asAA2zFo.jpg",
+        "width": 3024
+      },
+      {
+        "height": 1755,
+        "media_key": "3_2131943652142571520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYvdMMbYAAVQgQ.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131943652083806208"
+          ],
+          "media_source_tweet_id": [
+            "2131943669825679566"
+          ]
+        },
+        "author_id": "2055822314969665536",
+        "conversation_id": "2132001227773005934",
+        "created_at": "2026-12-13T06:34:38.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T07:34:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132001227773005934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2113537801484664832",
+              "start": 3,
+              "username": "C10CC3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ewBBCbYo1o",
+              "end": 98,
+              "expanded_url": "https://x.com/C10CC3/status/2131943669825679566/photo/1",
+              "media_key": "3_2131943652083806208",
+              "start": 75,
+              "url": "https://t.co/ewBBCbYo1o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132001227773005934",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131943652083806208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131943669825679566",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @C10CC3: 提醒各位：去精神科医院看病时，千万别花钱做所谓的“神经递质检测”和“脑涨落图”这类检查，它们本质上是用伪科学包装的骗钱项目… https://t.co/ewBBCbYo1o"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131943652083806208",
+            "3_2131943652142571520"
+          ]
+        },
+        "author_id": "2113537801484664832",
+        "conversation_id": "2131943669825679566",
+        "created_at": "2026-12-13T02:45:55.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:45:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131943669825679566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ewBBCbYo1o",
+              "end": 85,
+              "expanded_url": "https://x.com/C10CC3/status/2131943669825679566/photo/1",
+              "media_key": "3_2131943652083806208",
+              "start": 62,
+              "url": "https://t.co/ewBBCbYo1o"
+            },
+            {
+              "display_url": "pic.x.com/ewBBCbYo1o",
+              "end": 85,
+              "expanded_url": "https://x.com/C10CC3/status/2131943669825679566/photo/2",
+              "media_key": "3_2131943652142571520",
+              "start": 62,
+              "url": "https://t.co/ewBBCbYo1o"
+            },
+            {
+              "display_url": "x.com/daisy38193824/…",
+              "end": 109,
+              "expanded_url": "https://twitter.com/daisy38193824/status/2131766960480293292",
+              "start": 86,
+              "url": "https://t.co/mO8GV4b6Us"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131943669825679566",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131943652083806208"
+          },
+          {
+            "media_key": "3_2131943652142571520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "zh.wikipedia.org/wiki/%E8%84%91…",
+                "end": 341,
+                "expanded_url": "https://zh.wikipedia.org/wiki/%E8%84%91%E7%A5%9E%E7%BB%8F%E9%80%92%E8%B4%A8%E6%A3%80%E6%B5%8B%E4%BB%AA%E9%AA%97%E5%B1%80",
+                "start": 318,
+                "url": "https://t.co/v1LW29uXAt"
+              }
+            ]
+          },
+          "text": "提醒各位：去精神科医院看病时，千万别花钱做所谓的“神经递质检测”和“脑涨落图”这类检查，它们本质上是用伪科学包装的骗钱项目\n\n具体操作很简单，给你的头戴上一个网状电极帽，用导线连接到旁边的机器上，装模作样的测几分钟。但问题在于神经递质是大脑内部的化学物质，根本不可能靠头皮上接几个电极用简单的物理方法就能直接测出来，这种检查输出的所有数据和图表都是电脑按照预设程序随机生成的，没有任何的科学依据\n\n更离谱的是，这种检查至今仍在很多精神科医院的门诊里还是必做项目，还在持续的骗钱，我自己2024年就在省会精神科医院被骗过几百块钱，如果你就诊时被要求做这类检查，直接拒绝然后换一家医院就好\n\nzh.wikipedia.脑神经递质检测仪骗局\nhttps://t.co/v1LW29uXAt"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 6405,
+          "like_count": 88,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131766960480293292",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "提醒各位：去精神科医院看病时，千万别花钱做所谓的“神经递质检测”和“脑涨落图”这类检查，它们本质上是用伪科学包装的骗钱项目 https://t.co/ewBBCbYo1o https://t.co/mO8GV4b6Us"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-17T01:27:33.000Z",
+        "description": "同类互fo，成分请查看@aeglepotato/点赞狂魔/平时喜欢说怪话和发癫/一般通过肉块爱好者/备用@aeglepotato /🦋@aeglepotato /匿名提问箱https://t.co/C8vIKrLtCN（最近不回复）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 79,
+                "start": 67,
+                "username": "aeglepotato"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/aeglepotato",
+                "end": 109,
+                "expanded_url": "https://ngl.link/aeglepotato",
+                "start": 86,
+                "url": "https://t.co/C8vIKrLtCN"
+              }
+            ]
+          }
+        },
+        "id": "2055822314969665536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132001227773005934",
+        "name": "🌈ALLice⛄赛博幽灵（半退推）",
+        "pinned_tweet_id": "2064878659698102753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055822314969665536/1790741335",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067517312576421888/aGH7Myxd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 519,
+          "following_count": 523,
+          "like_count": 23985,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 2147
+        },
+        "url": "",
+        "username": "GrievousPotato1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T07:52:10.000Z",
+        "description": "QQ 2390878368\n有严重的精神问题，在电子厂打工中\n2027年7月正式复活（离职）\n想要伴侣 😇 另一个号@tachisherry",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 58,
+                "username": "tachisherry"
+              }
+            ]
+          }
+        },
+        "id": "2113537801484664832",
+        "is_identity_verified": false,
+        "location": "苏州 南京",
+        "most_recent_tweet_id": "2131952940361625885",
+        "name": "枯萎的生命",
+        "pinned_tweet_id": "2128122589373706487",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113537801484664832/1796583402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131883043497607168/ERumt6zS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 69,
+          "like_count": 219,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 31
+        },
+        "url": "",
+        "username": "C10CC3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2055822314969665536",
+    "conversation_id": "2116017288256360787",
+    "created_at": "2026-10-30T04:00:09.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T05:00:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116017288256360787"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1099958845839818753",
+          "start": 3,
+          "username": "ok_4200"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116017288256360787",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115189098101231620",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ok_4200: 薯条是圈内合作伙伴，平时也会互相交流，已经三天联系不上了，请大家注意安全。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055822314969665536",
+        "conversation_id": "2116017288256360787",
+        "created_at": "2026-10-30T04:00:09.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:00:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116017288256360787"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1099958845839818753",
+              "start": 3,
+              "username": "ok_4200"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116017288256360787",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115189098101231620",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ok_4200: 薯条是圈内合作伙伴，平时也会互相交流，已经三天联系不上了，请大家注意安全。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1099958845839818753",
+        "conversation_id": "2115189098101231620",
+        "created_at": "2026-10-27T21:09:13.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T22:09:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115189098101231620"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fries420cn/sta…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/fries420cn/status/2112510383152095596",
+              "start": 38,
+              "url": "https://t.co/qlVmB2bXBI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115189098101231620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3999,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112510383152095596",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "薯条是圈内合作伙伴，平时也会互相交流，已经三天联系不上了，请大家注意安全。 https://t.co/qlVmB2bXBI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-17T01:27:33.000Z",
+        "description": "同类互fo，成分请查看@aeglepotato/点赞狂魔/平时喜欢说怪话和发癫/一般通过肉块爱好者/备用@aeglepotato /🦋@aeglepotato /匿名提问箱https://t.co/C8vIKrLtCN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "aeglepotato"
+              },
+              {
+                "end": 79,
+                "start": 67,
+                "username": "aeglepotato"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/aeglepotato",
+                "end": 109,
+                "expanded_url": "https://ngl.link/aeglepotato",
+                "start": 86,
+                "url": "https://t.co/C8vIKrLtCN"
+              }
+            ]
+          }
+        },
+        "id": "2055822314969665536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116017288256360787",
+        "name": "🌈ALLice⛄赛博幽灵",
+        "pinned_tweet_id": "2064878659698102753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055822314969665536/1790741335",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067517312576421888/aGH7Myxd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 505,
+          "like_count": 23779,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2100
+        },
+        "url": "",
+        "username": "GrievousPotato1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-25T09:06:39.000Z",
+        "description": "我回来啦！之前账号@fine_420 可以通过私密留言问题 看到会回复",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "fine_420"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/YFL_420",
+                "end": 23,
+                "expanded_url": "https://t.me/YFL_420",
+                "start": 0,
+                "url": "https://t.co/4HtO2bcNNN"
+              }
+            ]
+          }
+        },
+        "id": "1099958845839818753",
+        "is_identity_verified": true,
+        "location": "420共和国",
+        "most_recent_tweet_id": "2116011016387748220",
+        "name": "伊芙琳 420 🍃🎫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1099958845839818753/1790665929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104831533978943488/1GuKH6GF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 419,
+          "following_count": 25,
+          "like_count": 213,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 275
+        },
+        "url": "https://t.co/4HtO2bcNNN",
+        "username": "ok_4200",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
